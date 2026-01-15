@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Mensagem para Você</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+      margin: 0;
+      transition: background 1s;
+    }
+
+    .card {
+      background: rgba(0,0,0,0.4);
+      padding: 50px 60px;
+      border-radius: 20px;
+      max-width: 700px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      margin-bottom: 25px;
+    }
+
+    #mensagem {
+      font-size: 1.6rem;
+      line-height: 1.6;
+    }
+
+    #coracao {
+      transition: color 1s;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        padding: 35px 25px;
+        max-width: 90%;
+      }
+      h2 {
+        font-size: 2.2rem;
+      }
+      #mensagem {
+        font-size: 1.3rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 1.8rem;
+      }
+      #mensagem {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2><span id="coracao">💖</span> Mensagem para você!</h2>
+    <p id="mensagem"></p>
+  </div>
+
+  <script>
+    const cores = [
+      ["#4CAF50", "#2E7D32"], 
+      ["#2196F3", "#0D47A1"], 
+      ["#9C27B0", "#4A148C"],
+      ["#FF9800", "#E65100"], 
+      ["#F44336", "#B71C1C"],
+      ["#009688", "#004D40"],
+      ["#3F51B5", "#1A237E"],
+      ["#795548", "#3E2723"],
+      ["#607D8B", "#263238"],
+      ["#673AB7", "#311B92"]
+    ];
+
+    const corSorteada = cores[Math.floor(Math.random() * cores.length)];
+    document.body.style.background = `linear-gradient(135deg, ${corSorteada[0]}, ${corSorteada[1]})`;
+    document.getElementById("coracao").style.color = corSorteada[0];
+
+    const mensagens = [
+      "Obrigado por estar aqui hoje! Você faz diferença",
+      "Seu esforço faz a diferença para todos ao redor.",
+      "Você tem um sorriso lindo!",
+      "O coração alegre traz beleza ao rosto",
+      "Hoje seu dia pode ficar ainda melhor, só depende de você.",
+      "Você deixa o ambiente mais leve.",
+      "Sua presença faz bem a todos.",
+      "Você espalha coisas boas naturalmente.",
+      "Seu jeito torna tudo mais agradável.",
+      "Você ilumina o dia de quem está perto.",
+      "Sua energia é contagiante.",
+      "Você inspira alegria e positividade.",
+      "Seu sorriso é acolhedor.",
+      "Você já abraçou alguém hoje?",
+      "Você transmite tranquilidade e conforto.",
+      "Você faz a diferença sem perceber.",
+      "Seu bom humor anima o ambiente.",
+      "Você transforma pequenos momentos em especiais.",
+      "Sua energia melhora o dia de alguém.",
+      "Você inspira sorrisos e leveza.",
+      "Sua alegria é sincera e inspiradora.",
+      "Você deixa o mundo ao redor mais positivo.",
+      "Seu sorriso traz conforto e alegria.",
+      "Você inspira leveza por onde passa.",
+      "Sua energia é agradável e positiva.",
+      "Você espalha felicidade.",
+      "Seu sorriso é um detalhe bonito no dia de alguém.",
+      "Você é importante para todos ao seu redor.",
+      "Sua alegria faz bem a quem está perto.",
+      "Você inspira momentos bons.",
+      "Você deixa o ambiente mais alegre.",
+      "Você tem um impacto positivo na vida das pessoas.",
+      "Sua luz ilumina o caminho de outros.",
+      "Você inspira carinho e boas energias.",
+      "Você pode ter um efeito positivo no dia das pessoas, só depende de você.",
+      "Um sorriso sincero ilumina o dia de quem está por perto.",
+      "Quem espalha alegria sem perceber, deixa o mundo melhor.",
+      "A gentileza é um brilho que nunca se apaga, seja gentil com os outros e consigo mesmo.",
+      "O que hoje parece difícil, amanhã pode ser mais leve.",
+      "Tudo o que a mente humana pode conceber e acreditar, ela pode alcançar",
+      "Você se torna aquilo em que pensa",
+      "A regra de ouro significa, substancialmente, fazer aos outros apenas aquilo que desejaríamos que os outros nos fizessem, se estivessem em nossa situação.",
+      "Quem desiste nunca vence e só vence quem nunca desiste.",
+      "Viver cada dia como se fosse o último é uma ótima oportunidade para aprender a amar cada segundo do seu dia.",
+      "Que os seus sonhos te levem para onde o seu coração seja feliz.",
+      "Tente mover o mundo - o primeiro passo será mover a si mesmo. ~Platão",
+      "O sol de amanhã vem com energia renovada.",
+      "Aproveite o hoje para fazer alguém feliz.",
+      "Cada novo dia é uma chance de ser melhor que ontem.",
+      "O amanhã permite recomeços, mesmo depois de dias difíceis.",
+      "Pequenas ações constantes geram grandes resultados."
+
+    ];
+
+    document.getElementById("mensagem").innerText = mensagens[Math.floor(Math.random() * mensagens.length)];
+  </script>
+</body>
+</html>
